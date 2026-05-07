@@ -40,7 +40,8 @@ INSTALLED_APPS = [
     'rest_framework',      
     'corsheaders',        
     'residentes',         
-    'paquetes',            
+    'paquetes',   
+    'llaves',         
 ]
 
 MIDDLEWARE = [
